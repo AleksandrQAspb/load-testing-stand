@@ -1,0 +1,10 @@
+prometheus_data/
+influxdb_data/
+grafana_prom_data/
+grafana_storage/
+
+.DS_Store
+Thumbs.db
+*.log
+
+**/data/
